@@ -312,6 +312,24 @@
             "acquisitionRouteDescription": "프로듀스"
         },
         {
+            "id": "item-exchange-event-quiz-001-01-a",
+            "name": "Q1回答A「500万回」",
+            "description": "「どやっと☆年末初星クイズ！」のQ1の回答アイテム\n問題：2026/12/21放送の生配信時点で、選抜試験、本戦含んだH.I.Fの総プロデュース挑戦回数に最も近いのはどれ？",
+            "acquisitionRouteDescription": "交換所"
+        },
+        {
+            "id": "item-exchange-event-quiz-001-01-b",
+            "name": "Q1回答B「3,000万回」",
+            "description": "「どやっと☆年末初星クイズ！」のQ1の回答アイテム\n問題：2026/12/21放送の生配信時点で、選抜試験、本戦含んだH.I.Fの総プロデュース挑戦回数に最も近いのはどれ？",
+            "acquisitionRouteDescription": "交換所"
+        },
+        {
+            "id": "item-exchange-event-quiz-001-01-c",
+            "name": "Q1回答C「5,000万回」",
+            "description": "「どやっと☆年末初星クイズ！」のQ1の回答アイテム\n問題：2026/12/21放送の生配信時点で、選抜試験、本戦含んだH.I.Fの総プロデュース挑戦回数に最も近いのはどれ？",
+            "acquisitionRouteDescription": "交換所"
+        },
+        {
             "id": "item-friend_coin",
             "name": "프렌드 코인",
             "description": "프렌드 가챠에 사용하는 코인",
@@ -954,6 +972,12 @@
             "acquisitionRouteDescription": "프로듀스 등"
         },
         {
+            "id": "item-medal-research-event-011",
+            "name": "세미나 너구리",
+            "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
             "id": "item-medal-story-character-introduction-001",
             "name": "함께 달려온 나날",
             "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
@@ -1442,6 +1466,12 @@
         {
             "id": "item-piece-idol_hrnm-3-018",
             "name": "[SUGAR FLAVOR]히메사키 리나미의 피스",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
+            "id": "item-piece-idol_hrnm-3-019",
+            "name": "[標]姫崎莉波のピース",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
             "acquisitionRouteDescription": "가챠 등"
         },
@@ -2076,6 +2106,12 @@
             "acquisitionRouteDescription": "가챠 등"
         },
         {
+            "id": "item-piece-idol_ttmr-3-019",
+            "name": "[標]月村手毬のピース",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
             "id": "item-piece-idol_ttmr-3-021",
             "name": "[「있잖아, 고백할게.」] 츠키무라 테마리의 조각",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
@@ -2226,6 +2262,12 @@
             "acquisitionRouteDescription": "콘테스트"
         },
         {
+            "id": "item-quiz-01-event-001-exchange",
+            "name": "どやっと☆年末初星クイズ！Q1回答券",
+            "description": "どやっと☆年末初星クイズ！Q1交換所で回答アイテムと交換できるアイテム",
+            "acquisitionRouteDescription": ""
+        },
+        {
             "id": "item-research-event-001",
             "name": "아사리 선생님 인감",
             "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 재추첨에 사용하는 아이템",
@@ -2281,6 +2323,12 @@
         },
         {
             "id": "item-research-event-010",
+            "name": "아사리 선생님 인감",
+            "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 재추첨에 사용하는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
+            "id": "item-research-event-011",
             "name": "아사리 선생님 인감",
             "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 재추첨에 사용하는 아이템",
             "acquisitionRouteDescription": "프로듀스 등"

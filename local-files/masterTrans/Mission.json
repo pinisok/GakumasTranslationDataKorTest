@@ -1402,6 +1402,10 @@
             "name": "「아이돌 길」으로 별을 획득"
         },
         {
+            "id": "hidden_mission-tower_hkne-clear_star_40",
+            "name": "「아이돌 길」으로 별을 획득"
+        },
+        {
             "id": "hidden_mission-tower_hmsz-clear_star_40",
             "name": "「아이돌 길」으로 별을 획득"
         },
@@ -6902,6 +6906,38 @@
             "name": "스킬 카드 「매혹적인 퍼포먼스」를 획득하고 프로듀스를 클리어하자"
         },
         {
+            "id": "mission-research-event-011-mission_1",
+            "name": "{threshold}일 로그인하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_10",
+            "name": "スキルカード「ビシッとキメ顔」を獲得してプロデュースをクリアしよう"
+        },
+        {
+            "id": "mission-research-event-011-mission_11",
+            "name": "スキルカード「イメチェン」を獲得してプロデュースをクリアしよう"
+        },
+        {
+            "id": "mission-research-event-011-mission_12",
+            "name": "SP 레슨을 {threshold}회 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_2",
+            "name": "플랜:센스 프로듀스 아이돌로 최종 시험에 {threshold}회 합격하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_3",
+            "name": "프로듀스 상담으로 {threshold}회 교환하자!"
+        },
+        {
+            "id": "mission-research-event-011-mission_8",
+            "name": "스킬 카드 「빛나는 너에게」를 획득하고 프로듀스를 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_9",
+            "name": "スキルカード「届いて！」を獲得してプロデュースをクリアしよう"
+        },
+        {
             "id": "mission-story-character-introduction-001-mission_11",
             "name": "AP를 {threshold} 소모하자"
         },
@@ -8795,7 +8831,7 @@
         },
         {
             "id": "achieve-i_card-hkne-3-000-03",
-            "name": "【メタモルフォーゼ】氷渡 香名江のプロデュースで評価A+以上を{threshold}回獲得"
+            "name": "【메타모르포제】히와타리 카나에의 프로듀스에서 평가 A+이상을\n{threshold}회 획득"
         },
         {
             "id": "achieve-i_card-hkne-3-000-04",
@@ -9264,6 +9300,30 @@
         {
             "id": "achieve-i_card-hrnm-3-018-06",
             "name": "【SUGAR FLAVOR】히메사키 리나미의 특훈 단계를 {threshold}로 만들기"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-01",
+            "name": "【標】姫崎 莉波のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-02",
+            "name": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-03",
+            "name": "【標】姫崎 莉波のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-04",
+            "name": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-05",
+            "name": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-06",
+            "name": "【標】姫崎 莉波の特訓段階を{threshold}にする"
         },
         {
             "id": "achieve-i_card-hski-2-000-04",
@@ -11258,6 +11318,30 @@
             "name": "【가라쿠타로드】츠키무라 테마리의 특훈 단계 {threshold} 달성"
         },
         {
+            "id": "achieve-i_card-ttmr-3-019-01",
+            "name": "【標】月村 手毬のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-02",
+            "name": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-03",
+            "name": "【標】月村 手毬のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-04",
+            "name": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-05",
+            "name": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-06",
+            "name": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
             "id": "achieve-i_card-ttmr-3-021-01",
             "name": "【「있잖아, 고백할게.」】츠키무라 테마리의 프로듀스로 최종 시험에 합격"
         },
@@ -11715,7 +11799,7 @@
         },
         {
             "id": "achieve-p_idol-amao-037",
-            "name": "有村 麻央でお仕事を合計{threshold}時間"
+            "name": "아리무라 마오로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-amao-038",
@@ -11867,7 +11951,7 @@
         },
         {
             "id": "achieve-p_idol-atbm-037",
-            "name": "雨夜 燕でお仕事を合計{threshold}時間"
+            "name": "아마야 츠바메로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-atbm-038",
@@ -11875,7 +11959,7 @@
         },
         {
             "id": "achieve-p_idol-atbm-039",
-            "name": "雨夜 燕で{threshold}回コンテストに挑戦"
+            "name": "아마야 츠바메로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achieve-p_idol-card-amao-002-1",
@@ -12239,7 +12323,7 @@
         },
         {
             "id": "achieve-p_idol-fktn-037",
-            "name": "藤田 ことねでお仕事を合計{threshold}時間"
+            "name": "후지타 코토네로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-fktn-038",
@@ -12251,63 +12335,63 @@
         },
         {
             "id": "achieve-p_idol-hkne-000",
-            "name": "氷渡 香名江でTrue Endをみる"
+            "name": "히와타리 카나에로 True End를 본다"
         },
         {
             "id": "achieve-p_idol-hkne-001",
-            "name": "氷渡 香名江のプロデュースでスキルカードを{threshold}回使用"
+            "name": "히와타리 카나에의 프로듀스에서 스킬카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hkne-002",
-            "name": "氷渡 香名江でレッスンを{threshold}回クリア"
+            "name": "히와타리 카나에로 레슨을 {threshold}회 클리어"
         },
         {
             "id": "achieve-p_idol-hkne-003",
-            "name": "氷渡 香名江でSPレッスンを{threshold}回クリア"
+            "name": "히와타리 카나에로 SP레슨을 {threshold}회 클리어"
         },
         {
             "id": "achieve-p_idol-hkne-004",
-            "name": "氷渡 香名江で最終試験に合格して評価B以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 B 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-p_idol-hkne-005",
-            "name": "氷渡 香名江で最終試験に合格して評価A以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 A 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-006",
-            "name": "氷渡 香名江で最終試験に合格して評価S以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 S 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-007",
-            "name": "氷渡 香名江のプロデュースを{threshold}回完了"
+            "name": "히와타리 카나에의 프로듀스를 {threshold}회 완료"
         },
         {
             "id": "achieve-p_idol-hkne-008",
-            "name": "氷渡 香名江の特訓段階を{threshold}にする"
+            "name": "히와타리 카나에의 특훈단계를 {threshold}로 한다"
         },
         {
             "id": "achieve-p_idol-hkne-009",
-            "name": "氷渡 香名江のプロデュースで最終試験に{threshold}回合格"
+            "name": "히와타리 카나에의 프로듀스에서 최종시험에 {threshold}회 합격"
         },
         {
             "id": "achieve-p_idol-hkne-010",
-            "name": "氷渡 香名江のファンを{threshold}人獲得"
+            "name": "히와타리 카나에의 팬을 {threshold}명 획득"
         },
         {
             "id": "achieve-p_idol-hkne-011",
-            "name": "氷渡 香名江の親愛度Lvを{threshold}にする"
+            "name": "히와타리 카나에의 친애도Lv을 {threshold}로 만든다"
         },
         {
             "id": "achieve-p_idol-hkne-012",
-            "name": "氷渡 香名江でプロデュース評価を合計{threshold}獲得"
+            "name": "히와타리 카나에로 프로듀스 평가를 합계 {threshold}획득"
         },
         {
             "id": "achieve-p_idol-hkne-013",
-            "name": "氷渡 香名江のプロデュースでスキルカードを{threshold}回強化"
+            "name": "히와타리 카나에의 프로듀스에서 스킬카드를 {threshold}회 강화"
         },
         {
             "id": "achieve-p_idol-hkne-014",
-            "name": "氷渡 香名江のビジュアルを1000以上に育成してプロデュースを完了"
+            "name": "히와타리 카나에의 비주얼을 1000이상으로 육성하여 프로듀스를 완료"
         },
         {
             "id": "achieve-p_idol-hkne-015",
@@ -12315,11 +12399,11 @@
         },
         {
             "id": "achieve-p_idol-hkne-016",
-            "name": "氷渡 香名江で最終試験に合格して評価S+以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 S+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-017",
-            "name": "氷渡 香名江の定期公演『初』難易度：マスターで最終試験1位を獲得"
+            "name": "히와타리 카나에의 정기공연 『하지메』난이도: 마스터로 최종시험 1위를 획득"
         },
         {
             "id": "achieve-p_idol-hkne-018",
@@ -12327,23 +12411,23 @@
         },
         {
             "id": "achieve-p_idol-hkne-020",
-            "name": "氷渡 香名江で最終試験に合格して評価SS以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 SS 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-021",
-            "name": "氷渡 香名江で最終試験に合格して評価SS+以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 SS+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-023",
-            "name": "氷渡 香名江で最終試験に合格して評価SSS以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 SSS 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-024",
-            "name": "氷渡 香名江で最終試験に合格して評価SSS+以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 SSS+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-027",
-            "name": "氷渡 香名江で最終試験に合格して評価S4以上を{threshold}回獲得"
+            "name": "히와타리 카나에로 최종시험에 합격하여 평가 S4 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-030",
@@ -12371,7 +12455,7 @@
         },
         {
             "id": "achieve-p_idol-hkne-037",
-            "name": "氷渡 香名江でお仕事を合計{threshold}時間"
+            "name": "히와타리 카나에로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hkne-038",
@@ -12523,7 +12607,7 @@
         },
         {
             "id": "achieve-p_idol-hmsz-037",
-            "name": "秦谷 美鈴でお仕事を合計{threshold}時間"
+            "name": "하타야 미스즈로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hmsz-038",
@@ -12679,7 +12763,7 @@
         },
         {
             "id": "achieve-p_idol-hrnm-037",
-            "name": "姫崎 莉波でお仕事を合計{threshold}時間"
+            "name": "히메사키 리나미로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hrnm-038",
@@ -12835,7 +12919,7 @@
         },
         {
             "id": "achieve-p_idol-hski-037",
-            "name": "花海 咲季でお仕事を合計{threshold}時間"
+            "name": "하나미 사키로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hski-038",
@@ -12987,7 +13071,7 @@
         },
         {
             "id": "achieve-p_idol-hume-037",
-            "name": "花海 佑芽でお仕事を合計{threshold}時間"
+            "name": "하나미 우메로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hume-038",
@@ -13143,7 +13227,7 @@
         },
         {
             "id": "achieve-p_idol-jsna-037",
-            "name": "十王 星南でお仕事を合計{threshold}時間"
+            "name": "주오 세나로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-jsna-038",
@@ -13151,7 +13235,7 @@
         },
         {
             "id": "achieve-p_idol-jsna-039",
-            "name": "十王 星南で{threshold}回コンテストに挑戦"
+            "name": "쥬오 세나로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achieve-p_idol-kcna-000",
@@ -13295,7 +13379,7 @@
         },
         {
             "id": "achieve-p_idol-kcna-037",
-            "name": "倉本 千奈でお仕事を合計{threshold}時間"
+            "name": "쿠라모토 치나로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-kcna-038",
@@ -13447,7 +13531,7 @@
         },
         {
             "id": "achieve-p_idol-kllj-037",
-            "name": "葛城 リーリヤでお仕事を合計{threshold}時間"
+            "name": "카츠라기 릴리야로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-kllj-038",
@@ -13455,7 +13539,7 @@
         },
         {
             "id": "achieve-p_idol-kllj-039",
-            "name": "葛城 リーリヤで{threshold}回コンテストに挑戦"
+            "name": "카츠라기 릴리야로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achieve-p_idol-shro-000",
@@ -13603,7 +13687,7 @@
         },
         {
             "id": "achieve-p_idol-shro-037",
-            "name": "篠澤 広でお仕事を合計{threshold}時間"
+            "name": "시노사와 히로로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-shro-038",
@@ -13755,7 +13839,7 @@
         },
         {
             "id": "achieve-p_idol-ssmk-037",
-            "name": "紫雲 清夏でお仕事を合計{threshold}時間"
+            "name": "시운 스미카로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-ssmk-038",
@@ -13911,7 +13995,7 @@
         },
         {
             "id": "achieve-p_idol-ttmr-037",
-            "name": "月村 手毬でお仕事を合計{threshold}時間"
+            "name": "츠키무라 테마리로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-ttmr-038",
@@ -13919,7 +14003,7 @@
         },
         {
             "id": "achieve-p_idol-ttmr-039",
-            "name": "月村 手毬で{threshold}回コンテストに挑戦"
+            "name": "츠키무라 테마리로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achievement_char_hume-024",
