@@ -337,7 +337,7 @@
         },
         {
             "id": "achieve-i_card-atbm-3-000-01",
-            "name": "저는, 결코",
+            "name": "나는, 결코",
             "description": "【이론무장하고】아마야 츠바메의 프로듀스로 최종 시험에 합격"
         },
         {
@@ -427,33 +427,33 @@
         },
         {
             "id": "achieve-i_card-atbm-3-018-01",
-            "name": "별을 흩어라",
-            "description": "【크라이아이】아마야 츠바메의 프로듀스로 최종시험에 합격"
+            "name": "별을 흩뜨려라",
+            "description": "【쿠라이아이】아마야 츠바메의 프로듀스로 최종시험에 합격"
         },
         {
             "id": "achieve-i_card-atbm-3-018-02",
-            "name": "크라이아이",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-03",
             "name": "기대에는 부응해 주지",
-            "description": "【크라이아이】아마야 츠바메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+            "description": "【쿠라이아이】아마야 츠바메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-i_card-atbm-3-018-04",
-            "name": "크라이아이+",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이+",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-05",
-            "name": "크라이아이++",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이++",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-06",
-            "name": "크라이아이+++",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이+++",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-020-01",
@@ -1384,6 +1384,36 @@
             "id": "achieve-i_card-hrnm-3-018-06",
             "name": "SUGAR FLAVOR +++",
             "description": "【SUGAR FLAVOR】히메사키 리나미의 특훈 단계를 {threshold}로 만들기"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-01",
+            "name": "私のなりたい姿",
+            "description": "【標】姫崎 莉波のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-02",
+            "name": "標",
+            "description": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-03",
+            "name": "世界で一番幸せな、『一番星』",
+            "description": "【標】姫崎 莉波のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-04",
+            "name": "標 +",
+            "description": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-05",
+            "name": "標 ++",
+            "description": "【標】姫崎 莉波の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-06",
+            "name": "標 +++",
+            "description": "【標】姫崎 莉波の特訓段階を{threshold}にする"
         },
         {
             "id": "achieve-i_card-hski-2-000-04",
@@ -2317,7 +2347,7 @@
         },
         {
             "id": "achieve-i_card-jsna-3-020-01",
-            "name": "넋을 잃고 바라본 옆모습",
+            "name": "눈을 뗄 수 없는 옆모습",
             "description": "【「있잖아, 고백할게.」】주오 세나의 프로듀스로 최종 시험에 합격"
         },
         {
@@ -3876,6 +3906,36 @@
             "description": "【가라쿠타로드】츠키무라 테마리의 특훈 단계 {threshold} 달성"
         },
         {
+            "id": "achieve-i_card-ttmr-3-019-01",
+            "name": "スーパースターの光",
+            "description": "【標】月村 手毬のプロデュースで最終試験に合格"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-02",
+            "name": "標",
+            "description": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-03",
+            "name": "呼んでくれないんですか？",
+            "description": "【標】月村 手毬のプロデュースで評価A+以上を{threshold}回獲得"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-04",
+            "name": "標 +",
+            "description": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-05",
+            "name": "標 ++",
+            "description": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-06",
+            "name": "標 +++",
+            "description": "【標】月村 手毬の特訓段階を{threshold}にする"
+        },
+        {
             "id": "achieve-i_card-ttmr-3-021-01",
             "name": "여름바람이 지나는 길",
             "description": "【「있잖아, 고백할게.」】츠키무라 테마리의 프로듀스로 최종 시험에 합격"
@@ -4647,8 +4707,8 @@
         },
         {
             "id": "achieve-p_idol-atbm-039",
-            "name": "百錬成鋼",
-            "description": "雨夜 燕で{threshold}回コンテストに挑戦"
+            "name": "백련성강",
+            "description": "아마야 츠바메로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achieve-p_idol-card-amao-002-1",
@@ -6622,8 +6682,8 @@
         },
         {
             "id": "achieve-p_idol-kllj-039",
-            "name": "挑んだ数だけ力になる",
-            "description": "葛城 リーリヤで{threshold}回コンテストに挑戦"
+            "name": "도전한 만큼 힘이 된다",
+            "description": "카츠라기 릴리야로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achieve-p_idol-shro-000",
@@ -7202,8 +7262,8 @@
         },
         {
             "id": "achieve-p_idol-ttmr-039",
-            "name": "腕が鳴る闘い",
-            "description": "月村 手毬で{threshold}回コンテストに挑戦"
+            "name": "실력을 발휘할 만한 승부",
+            "description": "츠키무라 테마리로 {threshold}회 콘테스트에 도전"
         },
         {
             "id": "achievement_char_hume-024",
