@@ -42298,7 +42298,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffMultiplePerTurnReduce",
-                    "text": "絶好調消費"
+                    "text": "절호조 감소 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61237,7 +61237,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffReduce",
-                    "text": "好調消費"
+                    "text": "호조 소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61654,7 +61654,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffReduce",
-                    "text": "好調消費"
+                    "text": "호조 감소 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62071,7 +62071,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffReduce",
-                    "text": "好調消費"
+                    "text": "호조 감소 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62488,7 +62488,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffReduce",
-                    "text": "好調消費"
+                    "text": "호조 감소 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -70665,7 +70665,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -70798,7 +70798,7 @@
                     "text": ""
                 }
             ],
-            "name": "一途な従者"
+            "name": "한결같은 종자"
         },
         {
             "id": "p_card-01-ido-1_138",
@@ -70892,7 +70892,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -71025,7 +71025,7 @@
                     "text": ""
                 }
             ],
-            "name": "一途な従者+"
+            "name": "한결같은 종자+"
         },
         {
             "id": "p_card-01-ido-1_138",
@@ -71119,7 +71119,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -71252,7 +71252,7 @@
                     "text": ""
                 }
             ],
-            "name": "一途な従者++"
+            "name": "한결같은 종자++"
         },
         {
             "id": "p_card-01-ido-1_138",
@@ -71346,7 +71346,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -71479,7 +71479,7 @@
                     "text": ""
                 }
             ],
-            "name": "一途な従者+++"
+            "name": "한결같은 종자+++"
         },
         {
             "id": "p_card-01-ido-100_039",
@@ -77091,7 +77091,7 @@
                     "text": ""
                 }
             ],
-            "name": "忠義を胸に+"
+            "name": "충의를 가슴에+"
         },
         {
             "id": "p_card-01-ido-2_170",
@@ -77348,7 +77348,7 @@
                     "text": ""
                 }
             ],
-            "name": "忠義を胸に++"
+            "name": "충의를 가슴에++"
         },
         {
             "id": "p_card-01-ido-2_170",
@@ -77605,7 +77605,7 @@
                     "text": ""
                 }
             ],
-            "name": "忠義を胸に+++"
+            "name": "충의를 가슴에+++"
         },
         {
             "id": "p_card-01-ido-3_013",
@@ -127307,7 +127307,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -127417,7 +127417,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>後のターン終了時、"
+                    "text": "턴</nobr> 후 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -127754,7 +127754,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -127864,7 +127864,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>後のターン終了時、"
+                    "text": "턴</nobr> 후 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -127997,7 +127997,7 @@
                     "text": ""
                 }
             ],
-            "name": "柔らかな光の中で+"
+            "name": "부드러운 빛 속에서+"
         },
         {
             "id": "p_card-01-ido-3_292",
@@ -128201,7 +128201,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -128311,7 +128311,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>後のターン終了時、"
+                    "text": "턴</nobr> 후 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -128444,7 +128444,7 @@
                     "text": ""
                 }
             ],
-            "name": "柔らかな光の中で++"
+            "name": "부드러운 빛 속에서++"
         },
         {
             "id": "p_card-01-ido-3_292",
@@ -128648,7 +128648,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "次のターンのターン終了時、"
+                    "text": "다음 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -128758,7 +128758,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>後のターン終了時、"
+                    "text": "턴</nobr> 후 턴 종료 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -128891,7 +128891,7 @@
                     "text": ""
                 }
             ],
-            "name": "柔らかな光の中で+++"
+            "name": "부드러운 빛 속에서+++"
         },
         {
             "id": "p_card-01-ido-3_293",
@@ -129135,7 +129135,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuffReduce",
-                    "text": "集中消費"
+                    "text": "집중 소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129238,7 +129238,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わない理屈"
+            "name": "엇갈리는 논리"
         },
         {
             "id": "p_card-01-ido-3_293",
@@ -129482,7 +129482,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuffReduce",
-                    "text": "集中消費"
+                    "text": "집중 소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129585,7 +129585,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わない理屈+"
+            "name": "엇갈리는 논리+"
         },
         {
             "id": "p_card-01-ido-3_293",
@@ -129829,7 +129829,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuffReduce",
-                    "text": "集中消費"
+                    "text": "집중 소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129992,7 +129992,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わない理屈++"
+            "name": "엇갈리는 논리++"
         },
         {
             "id": "p_card-01-ido-3_293",
@@ -130236,7 +130236,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuffReduce",
-                    "text": "集中消費"
+                    "text": "집중 소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -130399,7 +130399,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わない理屈+++"
+            "name": "엇갈리는 논리+++"
         },
         {
             "id": "p_card-01-ido-3_295",
@@ -130636,7 +130636,7 @@
                     "text": ""
                 }
             ],
-            "name": "スーパースターの光"
+            "name": "슈퍼스타의 빛"
         },
         {
             "id": "p_card-01-ido-3_295",
@@ -130873,7 +130873,7 @@
                     "text": ""
                 }
             ],
-            "name": "スーパースターの光+"
+            "name": "슈퍼스타의 빛+"
         },
         {
             "id": "p_card-01-ido-3_295",
@@ -131110,7 +131110,7 @@
                     "text": ""
                 }
             ],
-            "name": "スーパースターの光++"
+            "name": "슈퍼스타의 빛++"
         },
         {
             "id": "p_card-01-ido-3_295",
@@ -131347,7 +131347,7 @@
                     "text": ""
                 }
             ],
-            "name": "スーパースターの光+++"
+            "name": "슈퍼스타의 빛+++"
         },
         {
             "id": "p_card-01-ido-3_296",
@@ -131614,7 +131614,7 @@
                     "text": ""
                 }
             ],
-            "name": "私のなりたい姿"
+            "name": "내가 되고 싶은 모습"
         },
         {
             "id": "p_card-01-ido-3_296",
@@ -131881,7 +131881,7 @@
                     "text": ""
                 }
             ],
-            "name": "私のなりたい姿+"
+            "name": "내가 되고 싶은 모습+"
         },
         {
             "id": "p_card-01-ido-3_296",
@@ -132148,7 +132148,7 @@
                     "text": ""
                 }
             ],
-            "name": "私のなりたい姿++"
+            "name": "내가 되고 싶은 모습++"
         },
         {
             "id": "p_card-01-ido-3_296",
@@ -132415,7 +132415,7 @@
                     "text": ""
                 }
             ],
-            "name": "私のなりたい姿+++"
+            "name": "내가 되고 싶은 모습+++"
         },
         {
             "id": "p_card-01-men-0_007",
@@ -173600,7 +173600,7 @@
                     "text": ""
                 }
             ],
-            "name": "勝たしてもらうで！"
+            "name": "내가 이기겠데이!"
         },
         {
             "id": "p_card-01-sup-3_254",
@@ -173867,7 +173867,7 @@
                     "text": ""
                 }
             ],
-            "name": "勝たしてもらうで！+"
+            "name": "내가 이기겠데이!+"
         },
         {
             "id": "p_card-01-sup-3_254",
@@ -174134,7 +174134,7 @@
                     "text": ""
                 }
             ],
-            "name": "勝たしてもらうで！++"
+            "name": "내가 이기겠데이!++"
         },
         {
             "id": "p_card-01-sup-3_254",
@@ -174401,7 +174401,7 @@
                     "text": ""
                 }
             ],
-            "name": "勝たしてもらうで！+++"
+            "name": "내가 이기겠데이!+++"
         },
         {
             "id": "p_card-02-act-0_009",
@@ -185616,7 +185616,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -272213,7 +272213,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -272490,7 +272490,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -272767,7 +272767,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -273044,7 +273044,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -345450,7 +345450,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -345737,7 +345737,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStaminaReduceFix",
-                    "text": "固定体力消費"
+                    "text": "고정 체력 소비"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -426010,7 +426010,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わないプライド"
+            "name": "엇갈리는 프라이드"
         },
         {
             "id": "p_card-03-ido-3_294",
@@ -426294,7 +426294,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+15（1回まで）"
+                    "text": "+15 (1번만)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -426367,7 +426367,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わないプライド+"
+            "name": "엇갈리는 프라이드+"
         },
         {
             "id": "p_card-03-ido-3_294",
@@ -426651,7 +426651,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+15（1回まで）"
+                    "text": "+15 (1번만)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -426724,7 +426724,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わないプライド++"
+            "name": "엇갈리는 프라이드++"
         },
         {
             "id": "p_card-03-ido-3_294",
@@ -427008,7 +427008,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+15（1回まで）"
+                    "text": "+15 (1번만)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -427081,7 +427081,7 @@
                     "text": ""
                 }
             ],
-            "name": "噛み合わないプライド+++"
+            "name": "엇갈리는 프라이드+++"
         },
         {
             "id": "p_card-03-men-0_013",
@@ -435970,7 +435970,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "：手札に移動した時、"
+                    "text": ": 손패로 이동했을 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",

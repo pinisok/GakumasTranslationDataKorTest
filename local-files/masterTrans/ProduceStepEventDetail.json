@@ -16871,7 +16871,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "\nを選択して獲得\n未定義のパターン(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
+                    "text": "\n을(를) 선택해 획득\n정의되지 않은 패턴(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
                 }
             ]
         },
@@ -16946,7 +16946,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "\nを選択して獲得\n未定義のパターン(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
+                    "text": "\n을(를) 선택해 획득\n정의되지 않은 패턴(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
                 }
             ]
         },
@@ -17021,7 +17021,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "\nを選択して獲得\n未定義のパターン(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
+                    "text": "\n을(를) 선택해 획득\n정의되지 않은 패턴(Type: ProduceReward, ProduceCardSearchID: , PickRangeType: Select, PickCountMin: 0, PickCountMax: 0, EffectValueMin: 1, EffectValueMax: 1, ProduceRewardSetID: p_rd-card_set-legend-produce_006-all)"
                 }
             ]
         },
@@ -120745,7 +120745,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_01-2-137-0",
-                    "text": "お掃除の成果"
+                    "text": "청소의 성과"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120795,7 +120795,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_03-2-138-0",
-                    "text": "変身ヒーローズ"
+                    "text": "변신 히어로즈"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129510,7 +129510,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_01-3-356-0",
-                    "text": "お嬢様おでかけセット"
+                    "text": "아가씨 외출 세트"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129585,7 +129585,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_03-3-358-0",
-                    "text": "協力シューティング"
+                    "text": "협력 슈팅"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129660,7 +129660,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-sup-3_254",
-                    "text": "勝たしてもらうで！"
+                    "text": "내가 이기겠데이!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",

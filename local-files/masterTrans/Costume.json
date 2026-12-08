@@ -212,13 +212,13 @@
         },
         {
             "id": "amao-cstm-0184",
-            "name": "アンバランス",
-            "description": "【アンバランス】有村 麻央を入手"
+            "name": "언밸런스",
+            "description": "【언밸런스】아리무라 마오 입수"
         },
         {
             "id": "amao-cstm-0185",
-            "name": "アンバランス",
-            "description": "【アンバランス】有村 麻央の才能開花4段階目で入手"
+            "name": "언밸런스",
+            "description": "【언밸런스】아리무라 마오의 재능 개화 4단계 달성"
         },
         {
             "id": "amao-othr-0002",
@@ -397,13 +397,13 @@
         },
         {
             "id": "atbm-cstm-0184",
-            "name": "アンバランス",
-            "description": "【アンバランス】雨夜 燕を入手"
+            "name": "언밸런스",
+            "description": "【언밸런스】아마야 츠바메 입수"
         },
         {
             "id": "atbm-cstm-0185",
-            "name": "アンバランス",
-            "description": "【アンバランス】雨夜 燕の才能開花4段階目で入手"
+            "name": "언밸런스",
+            "description": "【언밸런스】아마야 츠바메의 재능 개화 4단계 달성"
         },
         {
             "id": "atbm-othr-0002",
@@ -653,52 +653,52 @@
         {
             "id": "hkne-cstm-0069",
             "name": "차일드 스모크",
-            "description": "チャイルドスモック（氷渡香名江）を購入"
+            "description": "차일드 스모크(히와타리 카나에)를 구입"
         },
         {
             "id": "hkne-cstm-0072",
             "name": "금빛의 빛",
-            "description": "氷渡香名江のアイドルへの道 ステージ10をクリア"
+            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
         },
         {
             "id": "hkne-cstm-0073",
             "name": "백금의 빛",
-            "description": "氷渡香名江のアイドルへの道 ステージ15をクリア"
+            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
         },
         {
             "id": "hkne-cstm-0108",
             "name": "메타모르포제",
-            "description": "【メタモルフォーゼ】氷渡 香名江を入手"
+            "description": "【메타모르포제】히와타리 카나에를 입수"
         },
         {
             "id": "hkne-cstm-0109",
             "name": "메타모르포제",
-            "description": "【メタモルフォーゼ】氷渡 香名江の才能開花4段階目で入手"
+            "description": "【메타모르포제】히와타리 카나에의 재능 개화 4단계 달성"
         },
         {
             "id": "hkne-cstm-0110",
             "name": "칠흑의 반짝임",
-            "description": "氷渡香名江のアイドルへの道 ステージ25をクリア"
+            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
         },
         {
             "id": "hkne-cstm-0111",
             "name": "세일러 수영복",
-            "description": "セーラーミズギ（氷渡香名江）を購入"
+            "description": "세일러 수영복(히와타리 카나에)을 구입"
         },
         {
             "id": "hkne-othr-0002",
             "name": "온천용 수영복",
-            "description": "温泉用水着（氷渡香名江）を購入"
+            "description": "온천용 수영복(히와타리 카나에)을 구입"
         },
         {
             "id": "hkne-othr-0004",
-            "name": "倉本家のお給仕服",
+            "name": "쿠라모토 가문의 시중복",
             "description": "처음부터 소지"
         },
         {
             "id": "hkne-schl-0000",
             "name": "하츠세키 학원 교복",
-            "description": "氷渡 香名江の親愛度Lvを10にする"
+            "description": "히와타리 카나에의 친애도 Lv 10 도달"
         },
         {
             "id": "hkne-trng-0000",
@@ -708,12 +708,12 @@
         {
             "id": "hkne-trng-0001",
             "name": "레슨웨어",
-            "description": "氷渡 香名江のマスターアチーブメントをRank3にする"
+            "description": "히와타리 카나에의 마스터 업적 Rank 3 달성"
         },
         {
             "id": "hkne-trng-0002",
             "name": "하츠보시 학원 체육복",
-            "description": "初星学園体操服（氷渡香名江）を購入"
+            "description": "하츠보시 학원 체육복(히와타리 카나에)을 구입"
         },
         {
             "id": "hmsz-casl-0002",
@@ -1108,12 +1108,12 @@
         {
             "id": "hrnm-cstm-0141",
             "name": "시루베",
-            "description": "【標】姫崎 莉波を入手"
+            "description": "【시루베】히메사키 리나미 입수"
         },
         {
             "id": "hrnm-cstm-0142",
             "name": "시루베",
-            "description": "【標】姫崎 莉波の才能開花4段階目で入手"
+            "description": "【시루베】히메사키 리나미의 재능 개화 4단계 달성"
         },
         {
             "id": "hrnm-cstm-0175",
@@ -2963,12 +2963,12 @@
         {
             "id": "ttmr-cstm-0141",
             "name": "시루베",
-            "description": "【標】月村 手毬を入手"
+            "description": "【시루베】츠키무라 테마리 입수"
         },
         {
             "id": "ttmr-cstm-0142",
             "name": "시루베",
-            "description": "【標】月村 手毬の才能開花4段階目で入手"
+            "description": "【시루베】츠키무라 테마리의 재능 개화 4단계 달성"
         },
         {
             "id": "ttmr-cstm-0173",
