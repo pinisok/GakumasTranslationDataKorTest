@@ -1,5 +1,76 @@
 # Localization Release Notes
 
+## 3.7.1 (2026-12-12)
+- Source: https://github.com/pinisok/gaku-patcher/releases/tag/3.7.1
+- Published: 2026-12-12T02:23:27Z
+- Changes: +81 added / ~18 jp-changed / -103 removed
+
+### Added keys
+- `time.day`
+- `common.plan_coin`
+- `produce.move.select.title.with_position`
+- `produce.lesson.card_warning_turn_end`
+- `produce.lesson.card_warning_exam_end`
+- `produce.lesson.trigger.per_turn`
+- `produce.lesson.force_end`
+- `produce.lesson.force_end.sheet.description`
+- `produce.lesson.force_end.sheet.description.empty_name`
+- `produce.lesson.lesson.title`
+- `produce.lesson.audition.title`
+- `produce.lesson.overlay_band.playable_value_add`
+- `produce.lesson.overlay_band.force_turn_end`
+- `produce.lesson.force_end.text`
+- `produce.lesson.log.detail.force_end`
+- `produce.lesson.log.detail.force_turn_end`
+- `home.pvp.above_text.producer_ranking`
+- `home.gasha.probability_detail_overlay.tab.guaranteed`
+- `home.item_conversion.sheet.title`
+- `home.item_conversion.sheet.description`
+- … +61 more
+
+### JP changed
+- `home.gasha.item_confirm_sheet.execute.disable_toast`
+- `produce_prepare.easy_mode_apply`
+- `produce_prepare.easy_mode.setting_sheet.title`
+- `produce_prepare.easy_mode.setting_sheet.confirm`
+- `produce_prepare.easy_mode.start_produce_sheet.message`
+- `produce_prepare.easy_mode.continue_sheet.title`
+- `produce_prepare.easy_mode.continue_sheet.message`
+- `produce_card_skin.get_confirm.description`
+- `memory.filter.event.not_event`
+- `memory.inherit.select_produce_card.description`
+- `memory.inherit.confirm.sheet.warning`
+- `selection_memory.filter.event.not_event`
+- `story_event.box_gasha.gasha_reward.box_reset_toast`
+- `setting.produce.easy_mode_setting`
+- `setting.produce.easy_mode_confirm`
+- `refine.prepare.top.button.exchange`
+- `refine.retire.description`
+- `refine.retire.ok`
+
+### Removed keys
+- `achievement.cell.idol_card_lock`
+- `achievement.filter.no_has`
+- `achievement.master.breakdown.title`
+- `achievement.master.breakdown.total`
+- `achievement.master.reward.description`
+- `achievement.master.reward.title`
+- `achievement.master.reward_button`
+- `achievement.master.title`
+- `achievement.setting`
+- `achievement.top.description1`
+- `achievement.top.description2`
+- `achievement.top.description3`
+- `achievement.tower.detail.title`
+- `achievement.tower.star_max_1`
+- `achievement.tower.title`
+- `achievement.true_end.receive.title`
+- `card.idol_card.list.max`
+- `card.idol_card.release.confirm.sheet.message`
+- `card.idol_card.upgrade.potential_rank.description_with_common_resource`
+- `card.upgrade_status_list.tab_button.item_upgrade_after`
+- … +83 more
+
 ## 3.6.0 (2026-11-13)
 - Source: https://github.com/pinisok/gaku-patcher/releases/tag/3.6.0
 - Published: 2026-11-12T17:32:48Z
