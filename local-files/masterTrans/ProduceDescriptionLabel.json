@@ -91,7 +91,7 @@
         {
             "id": "Convert_StepLessonType_DanceLesson",
             "produceDescriptions": [],
-            "name": "【댄스 레슨·댄스 턴일 때】"
+            "name": "【댄스 레슨・댄스 턴일 때】"
         },
         {
             "id": "Convert_StepLessonType_SpLesson",
@@ -101,12 +101,12 @@
         {
             "id": "Convert_StepLessonType_VisualLesson",
             "produceDescriptions": [],
-            "name": "【비주얼 레슨·비주얼 턴일 때】"
+            "name": "【비주얼 레슨・비주얼 턴일 때】"
         },
         {
             "id": "Convert_StepLessonType_VocalLesson",
             "produceDescriptions": [],
-            "name": "【보컬 레슨·보컬 턴일 때】"
+            "name": "【보컬 레슨・보컬 턴일 때】"
         },
         {
             "id": "Description_ProduceCardIsInitial",
@@ -195,7 +195,7 @@
         {
             "id": "Label_Audition",
             "produceDescriptions": [],
-            "name": "시험·오디션"
+            "name": "시험・오디션"
         },
         {
             "id": "Label_AuditionNpcEnhance",
@@ -218,7 +218,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_Audition",
-                    "text": "시험·오디션"
+                    "text": "시험・오디션"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -254,7 +254,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_Audition",
-                    "text": "시험·오디션"
+                    "text": "시험・오디션"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -564,7 +564,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "스킬 카드 사용에 필요한 체력 증가\n강화 상태 ·"
+                    "text": "스킬 카드 사용에 필요한 체력 증가\n강화 상태 ・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -1064,7 +1064,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "스킬 카드 사용에 필요한 체력 감소\n강화 상태 ·"
+                    "text": "스킬 카드 사용에 필요한 체력 감소\n강화 상태 ・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2054,7 +2054,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "상승량을 150% 증가·소비 체력이 100% 증가\n스킬 카드를 사용할 때마다, "
+                    "text": "상승량을 150% 증가・소비 체력이 100% 증가\n스킬 카드를 사용할 때마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2170,7 +2170,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "상승량을 150% 증가·소비 체력이 100% 증가\n스킬 카드를 사용할 때마다, "
+                    "text": "상승량을 150% 증가・소비 체력이 100% 증가\n스킬 카드를 사용할 때마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2498,7 +2498,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+1·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -2924,7 +2924,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "전력치 저하 "
@@ -4451,7 +4451,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "上昇量を25%増加・"
+                    "text": "상승량을 25%증가・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4514,7 +4514,7 @@
                     "text": "증가량이 1 감소"
                 }
             ],
-            "name": "メタモルフォーゼ（披露）"
+            "name": "메타모르포제(피로)"
         },
         {
             "id": "Label_ExamMetamorphoseAfter_Produce",
@@ -4537,7 +4537,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "上昇量を25%増加・"
+                    "text": "상승량을 25%증가・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4600,7 +4600,7 @@
                     "text": "증가량이 1 감소"
                 }
             ],
-            "name": "メタモルフォーゼ（披露）"
+            "name": "메타모르포제(피로)"
         },
         {
             "id": "Label_ExamMetamorphose_Exam",
@@ -4683,7 +4683,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "の増加量を1追加・"
+                    "text": "의 증가량을 1추가・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4703,7 +4703,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "上昇量が25%減少\n\n"
+                    "text": "상승량이 25%감소"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4723,7 +4723,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "終了後、"
+                    "text": "종료 후,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4733,7 +4733,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "メタモルフォーゼ（披露）"
+                    "text": "메타모르포제(피로)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4743,7 +4743,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "になる"
+                    "text": "가 된다"
                 }
             ],
             "name": "메타모르포제(준비)"
@@ -4759,7 +4759,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "前半ターンの間、"
+                    "text": "전반턴 동안,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4819,7 +4819,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "の増加量を1追加・"
+                    "text": "의 증가량을 1추가・"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4839,7 +4839,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "上昇量が25%減少\n\n"
+                    "text": "상승량이 25%감소"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4859,7 +4859,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "終了後、"
+                    "text": "종료 후,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -4869,7 +4869,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "メタモルフォーゼ（披露）"
+                    "text": "메타모르포제(피로)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4879,7 +4879,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "になる"
+                    "text": "가 된다"
                 }
             ],
             "name": "메타모르포제(준비)"
@@ -4925,7 +4925,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5241,7 +5241,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5907,7 +5907,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5967,7 +5967,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+8·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -5987,7 +5987,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6103,7 +6103,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6163,7 +6163,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+8·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6183,7 +6183,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "+5·"
+                    "text": "#ERROR!"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7483,7 +7483,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "「주오 쿠니오의 아이돌 강화의 달·개」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
+                    "text": "「주오 쿠니오의 아이돌 강화의 달・개」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
                 }
             ],
             "name": "별의 반짝임"
@@ -7515,7 +7515,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時に手札にある場合、その"
+                    "text": "턴 종료시에 손 패에 있는 경우, 그"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7538,7 +7538,7 @@
                     "text": "이 종료될 때까지, 제외로 이동한다"
                 }
             ],
-            "name": "自動除外"
+            "name": "자동제외"
         },
         {
             "id": "Label_LessonAdd",
@@ -7637,7 +7637,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "레슨·자율 연습·공개 레슨·시험·오디션으로 인한 파라미터 상승을 증가시킨다"
+                    "text": "레슨・자율 연습・공개 레슨・시험・오디션으로 인한 파라미터 상승을 증가시킨다"
                 }
             ],
             "name": "파라미터 보너스"
@@ -8844,7 +8844,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "학원 활동은, 다음 일정을 포함\n수업·영업"
+                    "text": "학원 활동은, 다음 일정을 포함\n수업・영업"
                 }
             ],
             "name": "학원 활동"
@@ -8860,7 +8860,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "응원 선물은 다음 일정을 포함\n활동 지급·응원 선물"
+                    "text": "응원 선물은 다음 일정을 포함\n활동 지급・응원 선물"
                 }
             ],
             "name": "선물"

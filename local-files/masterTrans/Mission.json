@@ -4831,7 +4831,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_32",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_33",
@@ -4851,7 +4851,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_42",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_43",
@@ -4871,7 +4871,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_52",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_53",
@@ -6515,55 +6515,55 @@
         },
         {
             "id": "mission-refine_plan1-001-001",
-            "name": "TOPSのセクションを{threshold}回突破しよう"
+            "name": "TOPS의 섹션을 {threshold}회 돌파하자"
         },
         {
             "id": "mission-refine_plan1-001-002",
-            "name": "センス シーズン0でスキルカード「表現力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「표현력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-003",
-            "name": "センス シーズン0でスキルカード「判断力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「판단력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-004",
-            "name": "センス シーズン0でスキルカード「応用力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「응용력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-005",
-            "name": "センス シーズン0でスキルカード「完成度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「완성도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-006",
-            "name": "センス シーズン0でスキルカード「習熟度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「숙련도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-007",
-            "name": "センス シーズン0でスキルカード「洗練度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬카드 「세련도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-008",
-            "name": "TOPSでPポイントを{threshold}使おう"
+            "name": "TOPS에서 P포인트를 {threshold} 사용하자"
         },
         {
             "id": "mission-refine_plan1-001-009",
-            "name": "TOPSでスキルカードを{threshold}回使おう"
+            "name": "TOPS에서 스킬카드를 {threshold}회 사용하자"
         },
         {
             "id": "mission-refine_plan1-001-010",
-            "name": "TOPSでPドリンクを合計{threshold}獲得しよう"
+            "name": "TOPS에서 P드링크를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-011",
-            "name": "TOPSでPアイテムを合計{threshold}獲得しよう"
+            "name": "TOPS에서 P아이템을 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-012",
-            "name": "TOPSでスキルカードを{threshold}回カスタマイズしよう"
+            "name": "TOPS에서 스킬카드를 {threshold}회 커스터마이즈하자"
         },
         {
             "id": "mission-refine_plan1-001-013",
-            "name": "TOPSでレッスン・試験中に出現するミッションを{threshold}個達成しよう"
+            "name": "TOPS에서 레슨・시험중에 출현하는 미션을 {threshold}회 달성하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-amao-001",
