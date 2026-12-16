@@ -1751,31 +1751,31 @@
             "helpCategoryId": "help-tower",
             "id": "memory-memory-tower",
             "order": 4,
-            "name": "아이돌의 길 메모리 편성"
+            "name": "아이돌로의 길 메모리 편성"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower",
             "order": 1,
-            "name": "아이돌의 길"
+            "name": "아이돌로의 길"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-achivement",
             "order": 5,
-            "name": "아이돌의 길 업적"
+            "name": "아이돌로의 길 업적"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-ranking",
             "order": 6,
-            "name": "아이돌의 길 랭킹"
+            "name": "아이돌로의 길 랭킹"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-rule",
             "order": 2,
-            "name": "아이돌의 길 규칙"
+            "name": "아이돌로의 길 규칙"
         },
         {
             "helpCategoryId": "help-trail",
