@@ -160941,7 +160941,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -161024,7 +161024,7 @@
                     "text": ""
                 }
             ],
-            "name": "表現力α"
+            "name": "표현력α"
         },
         {
             "id": "p_card-01-ref-1_096",
@@ -161188,7 +161188,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -161271,7 +161271,7 @@
                     "text": ""
                 }
             ],
-            "name": "表現力α+"
+            "name": "표현력α+"
         },
         {
             "id": "p_card-01-ref-1_097",
@@ -161415,7 +161415,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -161498,7 +161498,7 @@
                     "text": ""
                 }
             ],
-            "name": "判断力α"
+            "name": "판단력α"
         },
         {
             "id": "p_card-01-ref-1_097",
@@ -161642,7 +161642,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -161725,7 +161725,7 @@
                     "text": ""
                 }
             ],
-            "name": "判断力α+"
+            "name": "판단력α+"
         },
         {
             "id": "p_card-01-ref-1_098",
@@ -161879,7 +161879,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -161962,7 +161962,7 @@
                     "text": ""
                 }
             ],
-            "name": "応用力α"
+            "name": "응용력α"
         },
         {
             "id": "p_card-01-ref-1_098",
@@ -162116,7 +162116,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -162199,7 +162199,7 @@
                     "text": ""
                 }
             ],
-            "name": "応用力α+"
+            "name": "응용력α+"
         },
         {
             "id": "p_card-01-ref-1_099",
@@ -162463,7 +162463,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_IsEndTurnLost",
-                    "text": "自動除外"
+                    "text": "자동 제외"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -162496,7 +162496,7 @@
                     "text": ""
                 }
             ],
-            "name": "適応力α"
+            "name": "적응력α"
         },
         {
             "id": "p_card-01-ref-1_099",
@@ -162760,7 +162760,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_IsEndTurnLost",
-                    "text": "自動除外"
+                    "text": "자동 제외"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -162793,7 +162793,7 @@
                     "text": ""
                 }
             ],
-            "name": "適応力α+"
+            "name": "적응력α+"
         },
         {
             "id": "p_card-01-ref-2_121",
@@ -162967,7 +162967,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -163050,7 +163050,7 @@
                     "text": ""
                 }
             ],
-            "name": "完成度α"
+            "name": "완성도α"
         },
         {
             "id": "p_card-01-ref-2_121",
@@ -163224,7 +163224,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -163307,7 +163307,7 @@
                     "text": ""
                 }
             ],
-            "name": "完成度α+"
+            "name": "완성도α+"
         },
         {
             "id": "p_card-01-ref-2_122",
@@ -163451,7 +163451,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -163534,7 +163534,7 @@
                     "text": ""
                 }
             ],
-            "name": "習熟度α"
+            "name": "숙련도α"
         },
         {
             "id": "p_card-01-ref-2_122",
@@ -163678,7 +163678,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -163761,7 +163761,7 @@
                     "text": ""
                 }
             ],
-            "name": "習熟度α+"
+            "name": "숙련도α+"
         },
         {
             "id": "p_card-01-ref-2_123",
@@ -163915,7 +163915,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -163998,7 +163998,7 @@
                     "text": ""
                 }
             ],
-            "name": "洗練度α"
+            "name": "세련도α"
         },
         {
             "id": "p_card-01-ref-2_123",
@@ -164152,7 +164152,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164235,7 +164235,7 @@
                     "text": ""
                 }
             ],
-            "name": "洗練度α+"
+            "name": "세련도α+"
         },
         {
             "id": "p_card-01-ref-3_256",
@@ -164269,7 +164269,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164299,7 +164299,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "に<nobr>10枚</nobr>"
+                    "text": "에 <nobr>10장</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -164339,7 +164339,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164442,7 +164442,7 @@
                     "text": ""
                 }
             ],
-            "name": "主体性α"
+            "name": "주체성α"
         },
         {
             "id": "p_card-01-ref-3_256",
@@ -164476,7 +164476,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164506,7 +164506,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "に<nobr>10枚</nobr>"
+                    "text": "에 <nobr>10장</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -164546,7 +164546,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164649,7 +164649,7 @@
                     "text": ""
                 }
             ],
-            "name": "主体性α+"
+            "name": "주체성α+"
         },
         {
             "id": "p_card-01-ref-3_257",
@@ -164683,7 +164683,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -164846,7 +164846,7 @@
                     "text": ""
                 }
             ],
-            "name": "柔軟性α"
+            "name": "유연성α"
         },
         {
             "id": "p_card-01-ref-3_257",
@@ -164880,7 +164880,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -165043,7 +165043,7 @@
                     "text": ""
                 }
             ],
-            "name": "柔軟性α+"
+            "name": "유연성α+"
         },
         {
             "id": "p_card-01-ref-3_258",
@@ -165077,7 +165077,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -165240,7 +165240,7 @@
                     "text": ""
                 }
             ],
-            "name": "積極性α"
+            "name": "적극성α"
         },
         {
             "id": "p_card-01-ref-3_258",
@@ -165274,7 +165274,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -165437,7 +165437,7 @@
                     "text": ""
                 }
             ],
-            "name": "積極性α+"
+            "name": "적극성α+"
         },
         {
             "id": "p_card-01-sup-2_087",
@@ -285982,7 +285982,7 @@
                     "text": ""
                 }
             ],
-            "name": "海底のゆりかご"
+            "name": "해저의 요람"
         },
         {
             "id": "p_card-02-ido-3_297",
@@ -286279,7 +286279,7 @@
                     "text": ""
                 }
             ],
-            "name": "海底のゆりかご+"
+            "name": "해저의 요람+"
         },
         {
             "id": "p_card-02-ido-3_297",
@@ -286576,7 +286576,7 @@
                     "text": ""
                 }
             ],
-            "name": "海底のゆりかご++"
+            "name": "해저의 요람++"
         },
         {
             "id": "p_card-02-ido-3_297",
@@ -286873,7 +286873,7 @@
                     "text": ""
                 }
             ],
-            "name": "海底のゆりかご+++"
+            "name": "해저의 요람+++"
         },
         {
             "id": "p_card-02-men-0_011",
