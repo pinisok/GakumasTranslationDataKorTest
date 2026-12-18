@@ -1394,7 +1394,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "의욕 소비 "
@@ -3927,7 +3927,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "집중 소비 "
@@ -5757,7 +5757,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "절호조 소비 "
@@ -5783,7 +5783,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "호조 소비 "
@@ -6559,7 +6559,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を消費"
+                    "text": "를 소비"
                 }
             ],
             "name": "호인상 소비 "

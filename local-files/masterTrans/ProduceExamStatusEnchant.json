@@ -77028,7 +77028,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -77038,7 +77038,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を1回使用するごとに、"
+                    "text": "를 1회 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -78963,7 +78963,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79058,7 +79058,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "でスキルカードを"
+                    "text": "로 스킬 카드를"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -79078,7 +79078,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "時、"
+                    "text": "시,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79183,7 +79183,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79193,7 +79193,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を8回使用するごとに、"
+                    "text": "를 8번 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79223,7 +79223,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79558,7 +79558,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を1枚引いた時、"
+                    "text": "를 1장을 뽑았을 때,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79743,7 +79743,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "手札を<nobr>3枚まで</nobr>選択し、"
+                    "text": "손 패를 <nobr>3장까지</nobr> 선택해,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -79803,7 +79803,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>3枚</nobr>になるように、山札にあるスキルカードを、ランダムに"
+                    "text": "가 <nobr>3장</nobr>이 되도록, 덱에 있는 스킬 카드를, 무작위로"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -81798,7 +81798,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81953,7 +81953,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "でスキルカードを"
+                    "text": "로 스킬 카드를"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -81973,7 +81973,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "時、"
+                    "text": "시,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82078,7 +82078,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82508,7 +82508,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を10回使用するごとに、"
+                    "text": "를 10번 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82623,7 +82623,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を10回使用するごとに、"
+                    "text": "를 10번 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82758,7 +82758,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "山札か捨札にあるスキルカードを<nobr>1枚まで</nobr>選択し、"
+                    "text": "덱 또는 버린 패에 있는 스킬 카드를 <nobr>1장까지</nobr> 선택해,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -101368,7 +101368,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "でスキルカードを"
+                    "text": "로 스킬 카드를"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -101388,7 +101388,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "時、"
+                    "text": "시,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101418,7 +101418,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101563,7 +101563,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101573,7 +101573,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を5回使用するごとに、"
+                    "text": "를 5번 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101603,7 +101603,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101688,7 +101688,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101698,7 +101698,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を5回使用するごとに、"
+                    "text": "를 5번 사용할 때마다,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -101728,7 +101728,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "山札か捨札にあるスキルカードを<nobr>1枚まで</nobr>選択し、"
+                    "text": "덱 또는 버린 패에 있는 스킬 카드를 <nobr>1장까지</nobr> 선택해,"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",

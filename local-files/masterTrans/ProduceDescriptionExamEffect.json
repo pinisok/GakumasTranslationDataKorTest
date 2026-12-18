@@ -31,7 +31,7 @@
         },
         {
             "type": "ProduceExamEffectType_ExamStaminaReduceFix",
-            "name": "固定体力消費"
+            "name": "고정 체력 소모"
         },
         {
             "type": "ProduceExamEffectType_ExamLessonBuff",
