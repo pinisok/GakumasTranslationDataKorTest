@@ -1,5 +1,33 @@
 # Localization Release Notes
 
+## 3.7.3 (2026-12-19)
+- Source: https://github.com/pinisok/gaku-patcher/releases/tag/3.7.3
+- Published: 2026-12-18T15:50:00Z
+- Changes: +0 added / ~0 jp-changed / -103 removed
+
+### Removed keys
+- `achievement.cell.idol_card_lock`
+- `achievement.filter.no_has`
+- `achievement.master.breakdown.title`
+- `achievement.master.breakdown.total`
+- `achievement.master.reward.description`
+- `achievement.master.reward.title`
+- `achievement.master.reward_button`
+- `achievement.master.title`
+- `achievement.setting`
+- `achievement.top.description1`
+- `achievement.top.description2`
+- `achievement.top.description3`
+- `achievement.tower.detail.title`
+- `achievement.tower.star_max_1`
+- `achievement.tower.title`
+- `achievement.true_end.receive.title`
+- `card.idol_card.list.max`
+- `card.idol_card.release.confirm.sheet.message`
+- `card.idol_card.upgrade.potential_rank.description_with_common_resource`
+- `card.upgrade_status_list.tab_button.item_upgrade_after`
+- … +83 more
+
 ## 3.7.2 (2026-12-18)
 - Source: https://github.com/pinisok/gaku-patcher/releases/tag/3.7.2
 - Published: 2026-12-17T15:47:40Z
