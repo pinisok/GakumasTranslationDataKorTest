@@ -13091,7 +13091,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "-2・"
+                    "text": "-2·"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -13177,7 +13177,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "-2・"
+                    "text": "-2·"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -13254,7 +13254,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "-2・"
+                    "text": "-2·"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -13340,7 +13340,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "-2・"
+                    "text": "-2·"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -22525,7 +22525,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamAddGrowEffect, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-target_is_self, PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamAddGrowEffect, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-target_is_self, PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -22551,7 +22551,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamAddGrowEffect, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-target_is_self, PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamAddGrowEffect, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-target_is_self, PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -139762,7 +139762,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1300, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1300, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -139788,7 +139788,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1300, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1300, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -141963,7 +141963,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1600, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1600, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -141989,7 +141989,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1600, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1600, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -142898,7 +142898,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1700, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1700, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -142924,7 +142924,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1700, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1700, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -143574,7 +143574,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1800, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1800, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -143600,7 +143600,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 1800, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 1800, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -145588,7 +145588,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2200, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2200, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -145614,7 +145614,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2200, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2200, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -146523,7 +146523,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2400, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2400, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -146549,7 +146549,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2400, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2400, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -147012,7 +147012,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2500, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2500, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -147038,7 +147038,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonDependBlock, EffectValue1: 2500, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonDependBlock, EffectValue1: 2500, EffectValue2: 250, EffectCount: 1, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -195907,7 +195907,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonValueMultipleDown, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-deck_all, PickRangeType: All, PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonValueMultipleDown, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-deck_all, PickRangeType: All, PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -195933,7 +195933,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamLessonValueMultipleDown, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-deck_all, PickRangeType: All, PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamLessonValueMultipleDown, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: p_card_search-deck_all, PickRangeType: All, PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -272047,7 +272047,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -272073,7 +272073,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 0, EffectValue2: 0, EffectCount: 0, EffectTurn: 0, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -274013,7 +274013,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 5, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 5, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -274039,7 +274039,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 5, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 5, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
@@ -274056,7 +274056,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 20, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 20, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ],
             "customizeProduceDescriptions": [
@@ -274082,7 +274082,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "未定義のパターン(Type: ExamStatusEnchant, EffectValue1: 20, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
+                    "text": "미정의 패턴(Type: ExamStatusEnchant, EffectValue1: 20, EffectValue2: 0, EffectCount: 2, EffectTurn: -1, ProduceCardSearchID: , PickRangeType: , PickCountMin: 0, PickCountMax: 0, PickCountType: , ProduceCardSearch2TemplateNumber: 0, ProduceExamPickFusionExchangeType: )"
                 }
             ]
         },
