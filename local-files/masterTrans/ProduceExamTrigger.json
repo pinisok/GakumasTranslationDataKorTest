@@ -61702,7 +61702,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, "
+                    "text": "가 <nobr>3장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61740,7 +61740,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>3장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61778,7 +61778,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>3장 이상</nobr>일 때, "
+                    "text": "가 <nobr>3장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -61819,7 +61819,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61857,7 +61857,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -61895,7 +61895,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
@@ -62170,7 +62170,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62208,7 +62208,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, 사용 가능"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, 사용 가능"
                 }
             ],
             "playEffectProduceDescriptions": [
@@ -62246,7 +62246,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>7장 이상</nobr>일 때, "
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ]
         },
