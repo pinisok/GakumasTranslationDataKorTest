@@ -82271,7 +82271,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡아(빛)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82334,7 +82334,7 @@
                     "text": ""
                 }
             ],
-            "name": "燃え上がる輝き"
+            "name": "타오르는 빛"
         },
         {
             "id": "pitem_01-3-335-1",
@@ -82407,7 +82407,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡아(빛)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -82530,7 +82530,7 @@
                     "text": ""
                 }
             ],
-            "name": "燃え上がる輝き+"
+            "name": "타오르는 빛+"
         },
         {
             "id": "pitem_01-3-340-0",
@@ -140985,7 +140985,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-02-ido-3_212",
-                    "text": "伝われ～～～っ！"
+                    "text": "전해져라~~~! "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -141158,7 +141158,7 @@
                     "text": "내 1회)"
                 }
             ],
-            "name": "夢中にさせる輝き"
+            "name": "마음을 사로잡는 빛"
         },
         {
             "id": "pitem_02-3-331-1",
@@ -141281,7 +141281,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-02-ido-3_212",
-                    "text": "伝われ～～～っ！"
+                    "text": "전해져라~~~! "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -141394,7 +141394,7 @@
                     "text": "내 1회)"
                 }
             ],
-            "name": "夢中にさせる輝き+"
+            "name": "마음을 사로잡는 빛+"
         },
         {
             "id": "pitem_02-3-336-0",
@@ -143267,7 +143267,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ダンスSPレッスン終了時、Pポイントが200以上の場合、\n"
+                    "text": "댄스 SP레슨 종료 시, P포인트가 200 이상일 때,\n"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -143390,7 +143390,7 @@
                     "text": "(프로듀스 중 2회)"
                 }
             ],
-            "name": "好き放題アレンジ♪"
+            "name": "내 맘대로 어레인지♪"
         },
         {
             "id": "pitem_02-3-398-0",
@@ -144068,7 +144068,7 @@
                     "text": "(프로듀스 중 2회)"
                 }
             ],
-            "name": "極秘ミッションメモ"
+            "name": "극비 미션 메모"
         },
         {
             "id": "pitem_03-0-003-0-000",

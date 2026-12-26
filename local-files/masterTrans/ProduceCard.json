@@ -114587,7 +114587,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114797,7 +114797,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114807,7 +114807,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -114827,7 +114827,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114990,7 +114990,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも"
+            "name": "이뤄낸 꿈은, 지금도"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115024,7 +115024,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115234,7 +115234,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115244,7 +115244,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -115264,7 +115264,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115427,7 +115427,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも+"
+            "name": "이뤄낸 꿈은, 지금도+"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115461,7 +115461,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115671,7 +115671,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115681,7 +115681,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -115701,7 +115701,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115864,7 +115864,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも++"
+            "name": "이뤄낸 꿈은, 지금도++"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115898,7 +115898,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116108,7 +116108,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116118,7 +116118,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -116138,7 +116138,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116301,7 +116301,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも+++"
+            "name": "이뤄낸 꿈은, 지금도+++"
         },
         {
             "id": "p_card-01-ido-3_213",
@@ -119441,7 +119441,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119564,7 +119564,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に"
+            "name": "여러분을 사로잡을게요"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -119688,7 +119688,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119811,7 +119811,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に+"
+            "name": "여러분을 사로잡을게요+"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -119935,7 +119935,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120118,7 +120118,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に++"
+            "name": "여러분을 사로잡을게요++"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -120242,7 +120242,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120425,7 +120425,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に+++"
+            "name": "여러분을 사로잡을게요+++"
         },
         {
             "id": "p_card-01-ido-3_233",
@@ -135535,7 +135535,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -135545,7 +135545,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135555,7 +135555,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135575,7 +135575,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+4</nobr>）"
+                    "text": "<nobr>+4</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135648,7 +135648,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）"
+            "name": "여러분을 사로잡을게요(빛)"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -135912,7 +135912,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -135922,7 +135922,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135932,7 +135932,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135952,7 +135952,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+8</nobr>）"
+                    "text": "<nobr>+8</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136025,7 +136025,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）+"
+            "name": "여러분을 사로잡을게요(빛)+"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -136289,7 +136289,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -136299,7 +136299,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136309,7 +136309,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136329,7 +136329,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+10</nobr>）"
+                    "text": "<nobr>+10</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136402,7 +136402,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）++"
+            "name": "여러분을 사로잡을게요(빛)++"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -136666,7 +136666,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -136676,7 +136676,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136686,7 +136686,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136706,7 +136706,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+12</nobr>）"
+                    "text": "<nobr>+12</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136779,7 +136779,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）+++"
+            "name": "여러분을 사로잡을게요(빛)+++"
         },
         {
             "id": "p_card-01-men-0_007",
@@ -275728,7 +275728,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実"
+            "name": "꿈같은 현실"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -276055,7 +276055,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実+"
+            "name": "꿈같은 현실+"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -276382,7 +276382,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実++"
+            "name": "꿈같은 현실++"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -276709,7 +276709,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実+++"
+            "name": "꿈같은 현실+++"
         },
         {
             "id": "p_card-02-ido-3_201",
@@ -282648,7 +282648,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！"
+            "name": "전해져라~~~!"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -282915,7 +282915,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！+"
+            "name": "전해져라~~~!+"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -283182,7 +283182,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！++"
+            "name": "전해져라~~~!++"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -283449,7 +283449,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！+++"
+            "name": "전해져라~~~!+++"
         },
         {
             "id": "p_card-02-ido-3_214",
